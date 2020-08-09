@@ -9,3 +9,5 @@ target
 dump.rdb
 Test.java
 *.log
+config.bat
+node_modules

@@ -10,4 +10,5 @@ dump.rdb
 Test.java
 *.log
 config
-.env
+config.bat
+node_modules
